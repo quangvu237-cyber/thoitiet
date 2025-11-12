@@ -1,0 +1,168 @@
+/* ------------------ RESET ------------------ */
+* {
+  margin: 0; 
+  padding: 0; 
+  box-sizing: border-box; /* Giữ kích thước ổn định dù có padding/border */
+}
+
+/* ------------------ BODY ------------------ */
+body {
+  font-family: 'Poppins', sans-serif; /* Font chữ chính */
+  display: flex; /* Dùng flex để căn giữa nội dung */
+  justify-content: center; /* Căn ngang giữa */
+  align-items: center; /* Căn dọc giữa */
+  min-height: 100vh; /* Chiều cao tối thiểu bằng toàn màn */
+  background-size: cover; /* Ảnh nền phủ kín */
+  background-position: center; /* Ảnh nằm giữa */
+  background-repeat: no-repeat; /* Không lặp lại ảnh */
+}
+
+/* ------------------ APP CONTAINER ------------------ */
+.app-container {
+  background-color: rgba(34, 34, 34, 0.8); /* Nền tối mờ */
+  padding: 20px; /* Khoảng cách trong */
+  border-radius: 15px; /* Bo góc */
+  width: 90%;
+  max-width: 600px; /* Giới hạn chiều rộng */
+  text-align: center;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5); /* Đổ bóng */
+  opacity: 0.8; /* Làm mờ toàn khối */
+}
+
+/* ------------------ HEADER ------------------ */
+.app-header h1 {
+  font-size: 2.5rem; /* Cỡ chữ lớn */
+  color: #ff8c00; /* Cam nổi bật */
+}
+
+.app-header p {
+  font-size: 1rem;
+  color: #aaa; /* Màu xám nhẹ */
+  margin-bottom: 20px;
+}
+
+/* ------------------ SEARCH BAR ------------------ */
+.search-container {
+  display: flex;
+  justify-content: center;
+  gap: 10px; /* Khoảng cách giữa input và nút */
+  margin-bottom: 20px;
+}
+
+input[type="text"] {
+  padding: 10px;
+  font-size: 1rem;
+  border-radius: 25px; /* Bo tròn */
+  border: none;
+  flex: 1; /* Chiếm toàn chiều ngang còn lại */
+  background: #444; /* Nền xám đậm */
+  color: #fff;
+  outline: none; /* Ẩn viền khi focus */
+}
+
+input[type="text"]::placeholder {
+  color: #ccc; /* Màu chữ placeholder nhạt */
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  background-color: #ff8c00; /* Màu cam chủ đạo */
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: background-color 0.3s ease; /* Hiệu ứng hover mượt */
+}
+
+button:hover {
+  background-color: #cc6b00; /* Màu tối hơn khi hover */
+}
+
+/* ------------------ CURRENT WEATHER ------------------ */
+.current-weather {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: #333; /* Nền xám đậm */
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.current-weather .icon img {
+  width: 80px; /* Kích thước icon thời tiết */
+}
+
+.info h2 {
+  font-size: 2rem;
+  color: #ff8c00; /* Cam nổi bật */
+}
+
+.info p {
+  font-size: 1.2rem;
+  margin: 5px 0;
+  color: #fff; /* Chữ trắng cho dễ nhìn */
+}
+
+/* ------------------ FORECAST SECTION ------------------ */
+.forecast {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 cột đều nhau */
+  gap: 15px;
+}
+
+.day {
+  background: #333;
+  padding: 15px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+}
+
+.weekday {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #ff8c00;
+}
+
+.day .icon img {
+  width: 50px;
+}
+
+.temp {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #fff;
+}
+
+/* ------------------ DYNAMIC BACKGROUNDS ------------------ */
+body.clear {
+  background-image: url('https://images.pexels.com/photos/459451/pexels-photo-459451.jpeg');
+}
+
+body.clouds {
+  background-image: url('https://images.pexels.com/photos/459451/pexels-photo-459451.jpeg');
+}
+
+body.rain {
+  background-image: url('https://images.pexels.com/photos/459451/pexels-photo-459451.jpeg');
+}
+
+body.snow {
+  background-image: url('https://images.pexels.com/photos/459451/pexels-photo-459451.jpeg');
+}
+
+body.default {
+  background-image: url('https://images.pexels.com/photos/459451/pexels-photo-459451.jpeg');
+}
+
+/* Ảnh nền mặc định (nếu chưa đổi) */
+body {
+  background-image: url('https://media.istockphoto.com/id/926497236/photo/tropical-sea-in-summer.jpg?b=1&s=170667a&w=0&k=20&c=..." alt="Tropical sea');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
